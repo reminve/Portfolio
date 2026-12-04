@@ -4,6 +4,7 @@ import { Experience } from '../../interfaces/experience';
 import { SvgIconComponent } from '../../components/svg-icon.component';
 import { TranslatePipe } from '../../pipes/translate.pipe';
 import { TranslationService } from '../../services/translation.service';
+import { GMapsLinks } from '../../enums/gmaps';
 
 @Component({
   selector: 'app-experience',
@@ -25,7 +26,7 @@ export class ExperienceComponent {
         company_link: 'https://www.w3plus.fr/',
         logo: 'logo_w3p.png',
         location: 'Creuzier-le-neuf, France',
-        map_link: 'https://maps.app.goo.gl/98Q41EHDHuQeoBBZ8',
+        map_link: GMapsLinks.W3P,
         period: t.W3P_INTERN.PERIOD,
         description: t.W3P_INTERN.DESC,
         achievements: t.W3P_INTERN.ACHIEVEMENTS,
@@ -38,7 +39,7 @@ export class ExperienceComponent {
         company_link: 'https://www.w3plus.fr/',
         logo: 'logo_w3p.png',
         location: 'Creuzier-le-neuf, France',
-        map_link: 'https://maps.app.goo.gl/98Q41EHDHuQeoBBZ8',
+        map_link: GMapsLinks.W3P,
         period: t.W3P_DEV.PERIOD,
         description: t.W3P_DEV.DESC,
         achievements: t.W3P_DEV.ACHIEVEMENTS,
@@ -51,7 +52,7 @@ export class ExperienceComponent {
         company_link: 'https://crow.iemn.fr/',
         logo: 'logo_iemn.png',
         location: 'Villeneuve-d\'Ascq, France',
-        map_link: 'https://maps.app.goo.gl/B1uCTWm9ksSw4aVPA',
+        map_link: GMapsLinks.IEMN,
         period: t.IEMN_DEV.PERIOD,
         description: t.IEMN_DEV.DESC,
         achievements: t.IEMN_DEV.ACHIEVEMENTS,

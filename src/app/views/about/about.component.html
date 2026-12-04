@@ -11,7 +11,7 @@
       <p>{{ 'ABOUT.BACKGROUND_P' | translate }}</p>
 
       <h2>{{ 'ABOUT.PROFESSIONAL_TITLE' | translate }}</h2>
-      <p>{{ 'ABOUT.PROFESSIONAL_P' | translate }}</p>
+      <p class="multiline">{{ 'ABOUT.PROFESSIONAL_P' | translate }}</p>
       
       <div class="hobby-section">
         <h2>{{ 'ABOUT.BEYOND_TITLE' | translate }}</h2>
@@ -65,7 +65,7 @@
             </h3>
             <p class="timeline-date">2026 - 2028</p>
             <p class="timeline-school">
-              <a href="https://maps.app.goo.gl/V8RkNAUcCxuvC2D58" target="_blank" rel="noopener noreferrer">
+              <a [href]="masterMapLink" target="_blank" rel="noopener noreferrer">
                 {{ 'ABOUT.MASTER_SCHOOL' | translate }}
               </a>
             </p>
@@ -88,7 +88,7 @@
             </h3>
             <p class="timeline-date">2023 - 2026</p>
             <p class="timeline-school">
-              <a href="https://maps.app.goo.gl/bpPJAA69GBCQSsgr5" target="_blank" rel="noopener noreferrer">
+              <a [href]="butMapLink" target="_blank" rel="noopener noreferrer">
                 {{ 'ABOUT.BUT_SCHOOL' | translate }}
               </a>
             </p>
@@ -111,7 +111,7 @@
             </h3>
             <p class="timeline-date">2020 - 2023</p>
             <p class="timeline-school">
-              <a href="https://maps.app.goo.gl/tcCne6rstiab4h5x8" target="_blank" rel="noopener noreferrer">
+              <a [href]="lyceeMapLink" target="_blank" rel="noopener noreferrer">
                 Lycée Madame de Staël
               </a>
             </p>

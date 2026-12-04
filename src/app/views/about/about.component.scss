@@ -184,6 +184,10 @@ h2 {
   transform: scale(1.05);
 }
 
+.multiline {
+  white-space: pre-line;
+}
+
 .image-modal {
   position: fixed;
   top: 0;

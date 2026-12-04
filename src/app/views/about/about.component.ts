@@ -2,6 +2,7 @@ import { Component, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 import { TranslatePipe } from '../../pipes/translate.pipe';
+import { GMapsLinks } from '../../enums/gmaps';
 
 @Component({
   selector: 'app-about',
@@ -11,6 +12,10 @@ import { TranslatePipe } from '../../pipes/translate.pipe';
   styleUrl: './about.component.scss'
 })
 export class AboutComponent {
+  readonly masterMapLink = GMapsLinks.MASTER;
+  readonly butMapLink = GMapsLinks.BUT;
+  readonly lyceeMapLink = GMapsLinks.LYCEE;
+
   showModal = signal(false);
 
   openImageModal(): void {
