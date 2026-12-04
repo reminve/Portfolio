@@ -6,7 +6,7 @@ set_color cyan; echo "Déploiement du Portfolio sur GitHub Pages"; set_color nor
 # Vérifier que le CV existe dans public/
 if not test -f "public/CV_Remi_Neveu.pdf"
     set_color red; echo "❌ Erreur: Le fichier CV_Remi_Neveu.pdf n'existe pas dans le dossier public/"; set_color normal
-    set_color yellow; echo "   Placez votre CV dans: public/CV_Remi_Neveu.pdf"; set_color normal
+    set_color yellow; echo "   Il faut placer le CV dans: public/CV_Remi_Neveu.pdf"; set_color normal
     exit 1
 end
 
@@ -67,6 +67,5 @@ set_color cyan; echo "ℹ Pour mettre à jour votre CV:"; set_color normal
 set_color white; echo "  1. Remplacez le fichier: public/CV_Remi_Neveu.pdf"; set_color normal
 set_color white; echo "  2. Relancez: ./deploy.fish"; set_color normal
 echo
-set_color cyan; echo "Votre site sera disponible dans 1-2 minutes sur:"; set_color normal
+set_color cyan; echo "Portfolio disponible dans 1-2 minutes sur:"; set_color normal
 set_color white; echo "https://reminve.github.io/Portfolio/"; set_color normal
-set_color white; echo "https://codefirst.iut.uca.fr/kubernetes/reneveu/portfolio/"; set_color normal
