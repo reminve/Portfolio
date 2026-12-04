@@ -77,6 +77,20 @@ export class ProjectsComponent {
         img: 'logo_Pulse.png',
         codeLink: 'https://github.com/PulseSAE/pulse-frontend',
         category: 'web'
+      },
+      {
+        id: 5,
+        title: t.MUSEE_DECOUVERTE.TITLE,
+        description: t.MUSEE_DECOUVERTE.DESC,
+        detailedDescription: t.MUSEE_DECOUVERTE.DETAILED,
+        features: t.MUSEE_DECOUVERTE.FEATURES,
+        challenges: t.MUSEE_DECOUVERTE.CHALLENGES,
+        tags: ['React', 'TypeScript', 'web'],
+        techLogos: ['react', 'typescript'],
+        img: 'logo_musee_decouverte.png',
+        codeLink: 'https://github.com/reminve/MuseeDeLaDecouverteHumaine',
+        demoLink: 'https://reminve.github.io/MuseeDeLaDecouverteHumaine/',
+        category: 'web'
       }
     ];
   });

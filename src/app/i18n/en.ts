@@ -43,6 +43,9 @@ export const en: TranslationSchema = {
     DATABASE_TITLE: 'Databases',
     RECENT_PROJECTS_TITLE: 'Recent projects',
     LEARN_MORE: 'Learn more',
+    PROJECT_MUSEE_DECOUVERTE: "Museum of Human Discovery",
+    PROJECT_MUSEE_DECOUVERTE_DESC: "Web application for a virtual museum.",
+    PROJECT_MUSEE_DECOUVERTE_ALT: "Logo of the Museum of Human Discovery project",
     PROJECT_PULSE_DESC: 'Concert management and discovery application.',
     PROJECT_DEKAL_DESC: 'Digital adaptation of the Dekal board game.',
     PROJECT_DEKAL_MOBILE_DESC: 'Port of the board game Dekal for 1v1 mobile duels.'
@@ -140,6 +143,17 @@ export const en: TranslationSchema = {
           'Artist live streams with real-time chat'
         ],
         CHALLENGES: 'The primary challenge is delivering a smooth user experience alongside live artist streaming capabilities.'
+      },
+      MUSEE_DECOUVERTE: {
+        TITLE: 'Museum of Human Discovery',
+        DESC: 'Interactive web application for exploring human evolution.',
+        DETAILED: 'A web application, developed during the "Nuit de l\'Info" event, designed to educate users about human evolution through interactive exhibits and multimedia content. The project was created in a team of 3, in less than 15 hours and 22 minutes.',
+        FEATURES: [
+          'Interactive exhibits with multimedia content',
+          'Educational quizzes and activities',
+          'User-friendly navigation and accessibility features'
+        ],
+        CHALLENGES: 'Coding the application through one night, with a tight deadline and a small team.'
       }
     }
   },

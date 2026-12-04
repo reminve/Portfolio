@@ -51,6 +51,14 @@
   <div class="project-cards">
     <div class="project-card">
       <div class="project-image">
+        <img [src]="getImageUrl('logo_musee_decouverte.png')" alt="{{ 'HOME.PROJECT_MUSEE_DECOUVERTE_ALT' | translate }}" class="project-img">
+      </div>
+      <h3>{{ 'HOME.PROJECT_MUSEE_DECOUVERTE' | translate }}</h3>
+      <p>{{ 'HOME.PROJECT_MUSEE_DECOUVERTE_DESC' | translate }}</p>
+      <a routerLink="/projects" class="btn small">{{ 'HOME.LEARN_MORE' | translate }}</a>
+    </div>
+    <div class="project-card">
+      <div class="project-image">
         <img [src]="getImageUrl('logo_Pulse.png')" alt="Pulse" class="project-img">
       </div>
       <h3>Pulse</h3>
@@ -63,14 +71,6 @@
       </div>
       <h3>Dekal</h3>
       <p>{{ 'HOME.PROJECT_DEKAL_DESC' | translate }}</p>
-      <a routerLink="/projects" class="btn small">{{ 'HOME.LEARN_MORE' | translate }}</a>
-    </div>
-    <div class="project-card">
-      <div class="project-image">
-        <img [src]="getImageUrl('logo_dekal_duel.png')" alt="Dekal Mobile" class="project-img">
-      </div>
-      <h3>Dekal Mobile</h3>
-      <p>{{ 'HOME.PROJECT_DEKAL_MOBILE_DESC' | translate }}</p>
       <a routerLink="/projects" class="btn small">{{ 'HOME.LEARN_MORE' | translate }}</a>
     </div>
   </div>

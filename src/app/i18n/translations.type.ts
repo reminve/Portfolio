@@ -43,6 +43,9 @@ export interface TranslationSchema {
     DATABASE_TITLE: string;
     RECENT_PROJECTS_TITLE: string;
     LEARN_MORE: string;
+    PROJECT_MUSEE_DECOUVERTE: string;
+    PROJECT_MUSEE_DECOUVERTE_DESC: string;
+    PROJECT_MUSEE_DECOUVERTE_ALT: string;
     PROJECT_PULSE_DESC: string;
     PROJECT_DEKAL_DESC: string;
     PROJECT_DEKAL_MOBILE_DESC: string;
@@ -114,6 +117,13 @@ export interface TranslationSchema {
         CHALLENGES: string;
       };
       PULSE: {
+        TITLE: string;
+        DESC: string;
+        DETAILED: string;
+        FEATURES: string[];
+        CHALLENGES: string;
+      };
+      MUSEE_DECOUVERTE: {
         TITLE: string;
         DESC: string;
         DETAILED: string;

@@ -43,6 +43,9 @@ export const fr: TranslationSchema = {
     DATABASE_TITLE: 'Bases de données',
     RECENT_PROJECTS_TITLE: 'Projets récents',
     LEARN_MORE: 'En savoir plus',
+    PROJECT_MUSEE_DECOUVERTE: "Musée de la Découverte Humaine",
+    PROJECT_MUSEE_DECOUVERTE_DESC: "Application web pour un musée virtuel.",
+    PROJECT_MUSEE_DECOUVERTE_ALT: "Logo du projet Musée de la Découverte Humaine",
     PROJECT_PULSE_DESC: 'Application de gestion de concerts.',
     PROJECT_DEKAL_DESC: 'Portage du jeu de société Dekal.',
     PROJECT_DEKAL_MOBILE_DESC: 'Portage du jeu de société Dekal pour faire des 1vs1 sur mobile.'
@@ -140,6 +143,17 @@ export const fr: TranslationSchema = {
           "Live d'artistes avec chat en direct"
         ],
         CHALLENGES: "Le principal enjeu est d'apporter une expérience utilisateur fluide avec une gestion de live d'artistes."
+      },
+      MUSEE_DECOUVERTE: {
+        TITLE: 'Musée de la Découverte Humaine',
+        DESC: "Application web pour un musée virtuel.",
+        DETAILED: "Ce projet est une application web développée durant l'évènement de la Nuit de l'Info, qui permet aux utilisateurs de découvrir des expositions virtuelles. Ce projet a été réalisé en équipe de 3, en moins de 15 heures et 22 minutes.",
+        FEATURES: [
+          "Navigation interactive à travers les expositions",
+          "Quizz éducatifs à chaque entrée du musée",
+          "Navigation fluide et fonctionnalités d'accessibilité",
+        ],
+        CHALLENGES: "Le défi principal était de coder l'application durant la nuit, avec la fatigue, la contrainte de temps et l'équipe réduite."
       }
     }
   },
