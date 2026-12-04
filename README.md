@@ -1,52 +1,27 @@
-# Portfolio Développeur Web
+# Portfolio - Rémi Neveu
 
-Portfolio conçu pour présenter mon profil, mes compétences et mes réalisations de façon claire et plaisante pour l'utilisateur.
+Portfolio présentant mon parcours, mes projets et diverses expériences qui m’ont fait progresser. Il est disponible en français et en anglais, avec plusieurs options de thème.
 
-## Vision du projet
+## Voir le site
 
-Ce portfolio a été pensé comme une vitrine professionnelle :
+- [reminve.github.io/Portfolio](https://reminve.github.io/Portfolio/)
 
-- mettre en avant mes projets de manière concrète
-- valoriser mon parcours, mes compétences et mes expériences
-- faciliter la prise de contact directe
-- proposer une navigation fluide, responsive et accessible
+## À propos du site
 
-## Ce que contient le site
+Le portfolio est organisé en six pages : accueil, à propos, compétences, projets, expériences et contact. La page contact comprend un formulaire pour m'envoyer un mail. L’affichage peut être réglé en mode clair, sombre ou automatique, avec une couleur d’accent au choix.
 
-Le portfolio est structuré autour de 6 sections principales :
+## Technologies et outils
 
-- Accueil : introduction et positionnement
-- A propos : présentation de mon profil et de ma démarche
-- Compétences : synthèse des technologies et savoir-faire
-- Projets : réalisations sélectionnées
-- Expériences : parcours et mises en situation
-- Contact : formulaire de prise de contact rapide
-
-## Atouts du projet
-
-- Expérience utilisateur soignée
-: navigation claire, architecture simple et contenu scannable rapidement.
-- Design personnalisable
-: gestion du thème avec mode clair, sombre ou automatique, et choix de couleur d'accent.
-- Cohésion technique
-: application développée en Angular avec une structure maintenable.
-- Interactivité
-: formulaire de contact intégré pour encourager les échanges avec des potentiels recruteurs.
-- Adaptabilité multi-support
-: interface conçue pour rester confortable sur mobile comme sur desktop.
-
-## Technologies utilisées
-
-- Angular 21
-- TypeScript
+- Angular 21 et TypeScript
 - SCSS
-- Angular Router
-- Signals Angular
-- EmailJS (formulaire de contact)
+- Angular Router et Signals
+- EmailJS
 
-## Lien du portfolio
+## Lancer le projet
 
-Version en ligne :
-- https://reminve.github.io/Portfolio/
-- https://codefirst.iut.uca.fr/kubernetes/reneveu/portfolio/
+Installez les dépendances, puis démarrez le serveur de développement :
 
+```sh
+npm i
+npm start
+```
